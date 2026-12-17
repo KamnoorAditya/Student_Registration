@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Registration</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="script.js"></script>
+    </head>
+    <body>
+        <main class="container">
+            <div class="registration-container">
+                <header class="form-header">
+                    <h1>Student Registration</h1>
+                    <p>Enter your personal details</p>
+                </header>
+                <form id="my-form">
+                    <div class="form-section">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstname">First Name</label>
+                                <input type="text" id="firstname" placeholder="Enter your First Name" name="firstname" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastname">Last Name</label>
+                                <input type="text" name="lastname" placeholder="Enter your Last Name" id="lastname" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email-ID</label>
+                                <input type="email" id="email" placeholder="Enter email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" name="phone" id="phone" placeholder="Enter 10 digit number" required pattern="[0-9]{10}">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="dob">Date of Birth</label>
+                                <input type="date" id="dob" name="dob" required>
+                            </div>
+                            <div class="form-group">
+                                <span>Gender</span>
+                                <div class="radio-button">
+                                    <input type="radio" id="male" name="gender" value="Male" required>
+                                    <label for="male">Male</label>
+                                    <input type="radio" id="female" name="gender" value="Female" required>
+                                    <label for="female">Female</label>
+                                    <input type="radio" id="Others" name="gender" value="Others">
+                                    <label for="Others">Others</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-section">
+                        <h2>Address Section</h2>
+                        <div class="form-group">
+                            <label for="address">Residential Address</label>
+                            <textarea id="address" name="address" placeholder="Enter full address" required></textarea>
+                        </div>
+                    </div>
+                    <div class="questionnaire">
+                        <button type="button" id="continuebutton">Continue to Questionnaire</button>
+                        <div id="questions">
+                            <h2>Student Questionnaire</h2>
+                            <p>Answering these questions is optional.</p>
+                            <div class="question-group">
+                                <h3>1. What is your main goal for joining this program?</h3>
+                                <p>Select up to 2 options</p>
+                                <label>
+                                    <input type="checkbox" name="goal" value="Exam Preparation">
+                                    Exam / Test Preparation
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="goal" value="Skill Building">
+                                    Skill Building / Career Growth
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="goal" value="Academic Support">
+                                    Academic Support / Tutoring
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="goal" value="Personal Interest">
+                                    Personal Interest / Hobby
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="goal" value="Certification">
+                                    Certification
+                                </label>
+                            </div>
+                            <div class="question-group">
+                                <h3>2. How would you rate your current confidence?</h3>
+                                <label>
+                                    <input type="radio" name="confidence" value="1">
+                                    1 - Need full guidance
+                                </label>
+                                <label>
+                                    <input type="radio" name="confidence" value="2">
+                                    2
+                                </label>
+                                <label>
+                                    <input type="radio" name="confidence" value="3">
+                                    3 - Comfortable with basics
+                                </label>
+                                <label>
+                                    <input type="radio" name="confidence" value="4">
+                                    4
+                                </label>
+                                <label>
+                                    <input type="radio" name="confidence" value="5">
+                                    5 - Ready for advanced topics
+                                </label>
+                            </div>
+                            <div class="question-group">
+                                <h3>3. What is your current occupation or student status?</h3>
+                                <select id="occupation" name="occupation">
+                                    <option value="">Select occupation</option>
+                                    <option value="School Student">School Student</option>
+                                    <option value="College Student">College / University Student</option>
+                                    <option value="Recent Graduate">Recent Graduate / Job Seeker</option>
+                                    <option value="Working Professional">Working Professional</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <div class="question-group">
+                                <h3>4. How many hours per week can you dedicate to self-study?</h3>
+                                <label>
+                                    <input type="radio" name="hours" value="Less than 2 hours">
+                                    Less than 2 hours
+                                </label>
+                                <label>
+                                    <input type="radio" name="hours" value="2-5 hours">
+                                    2-5 hours
+                                </label>
+                                <label>
+                                    <input type="radio" name="hours" value="5-10 hours">
+                                    5-10 hours
+                                </label>
+                                <label>
+                                    <input type="radio" name="hours" value="10+ hours">
+                                    10+ hours
+                                </label>
+                            </div>
+                            <div class="question-group">
+                                <h3>5. What convinced you to choose our program?</h3>
+                                <label>
+                                    <input type="checkbox" name="reason" value="Course Curriculum">
+                                    Course Curriculum
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="reason" value="Faculty and Reviews">
+                                    Faculty / Reviews
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="reason" value="Affordable Fees">
+                                    Affordable Fees
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="reason" value="Flexible Timings">
+                                    Flexible Timings
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="reason" value="Convenience">
+                                    Location / Online Convenience
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" id="resetbutton">Reset</button>
+                        <button type="submit" id="submitbutton">Submit</button>
+                    </div>
+                </form>
+            </div>
+            <div class="records-container" id="recordsSection">
+                <h2>Registered Students</h2>
+                <div class="table-container">
+                <table id="studentTable">
+                    <thead>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Student Name</th>
+                            <th>Email</th>
+                            <th>Phone Number</th>
+                            <th>Date of Birth</th>
+                            <th>Gender</th>
+                            <th>Address</th>
+                            <th>Main Goal</th>
+                            <th>Confidence</th>
+                            <th>Occupation</th>
+                            <th>Study Hours</th>
+                            <th>Reasons</th>
+                            <th>Questionnaire Filled</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                    </tbody>
+                </table>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>
